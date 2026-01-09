@@ -1,0 +1,80 @@
+{
+  "name": "sharpapi/laravel-skills-database-api",
+  "description": "Skills Database API for Laravel powered by SharpAPI.com",
+  "keywords": [
+    "sharpapi",
+    "api",
+    "api integration",
+    "restful api",
+    "php",
+    "laravel",
+    "software development",
+    "skills",
+    "skills database",
+    "professional skills",
+    "skill categories",
+    "related skills",
+    "skill extraction",
+    "hr",
+    "recruitment"
+  ],
+  "homepage": "https://github.com/sharpapi/laravel-skills-database-api",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Dawid Makowski",
+      "email": "contact@sharpapi.com",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "ext-json": "*",
+    "guzzlehttp/guzzle": "^7.0",
+    "laravel/framework": "^9.0|^10.0|^11.0|^12.0",
+    "sharpapi/php-core": "^1.0",
+    "spatie/url": "^2.4"
+  },
+  "require-dev": {
+    "laravel/pint": "^1.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "SharpAPI\\SkillsDatabaseApi\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "SharpAPI\\SkillsDatabaseApi\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "post-autoload-dump": "",
+    "build": [
+    ],
+    "start": [
+      "Composer\\Config::disableProcessTimeout",
+      "@composer run build"
+    ],
+    "analyse": "vendor/bin/phpstan analyse",
+    "test": "vendor/bin/pest",
+    "test-coverage": "vendor/bin/pest --coverage",
+    "format": "vendor/bin/pint"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "pestphp/pest-plugin": true,
+      "phpstan/extension-installer": true
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "SharpAPI\\SkillsDatabaseApi\\SkillsDatabaseApiProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
