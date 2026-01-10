@@ -1,5 +1,6 @@
 {
   "name": "sharpapi/laravel-skills-database-api",
+  "version": "1.0.1",
   "description": "Skills Database API for Laravel powered by SharpAPI.com",
   "keywords": [
     "sharpapi",

@@ -51,11 +51,7 @@ class SkillsDatabaseApiService extends SharpApiClient
             $params['per_page'] = $limit;
         }
 
-        $response = $this->makeRequest(
-            'GET',
-            '/utilities/skills_list',
-            $params
-        );
+        $response = $this->makeGetRequest('/utilities/skills_list', $params);
 
         $responseData = json_decode((string) $response->getBody(), true);
         $results = $responseData['data'] ?? [];
@@ -82,12 +78,11 @@ class SkillsDatabaseApiService extends SharpApiClient
     {
         // Since there doesn't seem to be a direct endpoint for getting a skill by ID,
         // we'll get the full list and filter it
-        $response = $this->makeRequest(
-            'GET',
+        $response = $this->makeGetRequest(
             '/utilities/skills_list',
             ['per_page' => 100] // Get a larger number of results to increase chances of finding the skill
         );
-        
+
         $responseData = json_decode((string) $response->getBody(), true);
         $skills = $responseData['data'] ?? [];
         
