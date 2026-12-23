@@ -173,6 +173,20 @@ SHARP_API_BASE_URL=https://sharpapi.com/api/v1
 
 ---
 
+## Links
+
+Learn more about the [Skills Database API](https://sharpapi.com/en/catalog/utility/skills-database-api) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator)
+- [Job Positions API](https://sharpapi.com/en/catalog/utility/job-positions-api)
+- [Resume/CV Parsing API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
